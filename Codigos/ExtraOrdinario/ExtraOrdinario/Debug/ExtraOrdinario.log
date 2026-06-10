@@ -1,0 +1,15 @@
+﻿  Main.cpp
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(156,9): warning C4005: 'MAX_FRAMES': redefinición de macro
+      C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(49,9):
+      vea la definición anterior de “MAX_FRAMES”
+  
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(411,24): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(816,18): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1059,10): warning C4566: el carácter representado por el nombre de carácter universal '\uFFFD' no se puede representar en la página de códigos actual (1252)
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1131,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1132,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1136,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1137,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1139,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\ExtraOrdinario\Main.cpp(1140,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+  ExtraOrdinario.vcxproj -> C:\ProyectoCG\ExtraTercerPeriodo2026-2\ExtraOrdinario\Debug\ExtraOrdinario.exe
